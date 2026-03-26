@@ -3,7 +3,7 @@
 > **The Future of AI Module Management**  
 > 900+ Offline AI Modules | Zero API Costs | Complete Privacy | Enterprise-Grade Security
 
-[![Version](https://img.shields.io/badge/version-2.0.2-blue.svg)](https://github.com/vikrant-project/api-vault)
+[![Version](https://img.shields.io/badge/version-2.0.2-blue.svg)](https://github.com/vikrantproject/api-vault)
 [![Python](https://img.shields.io/badge/python-3.8+-green.svg)](https://python.org)
 [![License](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104.0-teal.svg)](https://fastapi.tiangolo.com)
@@ -95,7 +95,7 @@ Traditional AI platforms charge per request. With SOUL:
 
 ```bash
 # Clone the repository
-git clone https://github.com/vikrant-project/api-vault.git
+git clone https://github.com/vikrantproject/api-vault.git
 cd api-vault
 
 # Run SOUL (auto-installs dependencies)
@@ -277,8 +277,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 📞 Support & Community
 
-- **GitHub Issues**: [Report bugs](https://github.com/vikrant-project/api-vault/issues)
-- **Discussions**: [Ask questions](https://github.com/vikrant-project/api-vault/discussions)
+- **GitHub Issues**: [Report bugs](https://github.com/vikrantproject/api-vault/issues)
+- **Discussions**: [Ask questions](https://github.com/vikrantproject/api-vault/discussions)
 - **Email**: vikrantranahome@gmail.com
 
 ---
