@@ -4,7 +4,7 @@
 
 ### Step 1: Clone and Run
 ```bash
-git clone https://github.com/vikrantproject/api-vault.git
+git clone https://github.com/INS-Vikrant/api-vault.git
 cd api-vault
 python api-vault.py
 ```
@@ -519,7 +519,7 @@ curl -X POST http://localhost:9077/api/modules/EmotionDetector/execute \
 
 - **Swagger API Docs:** http://localhost:9077/docs
 - **ReDoc Documentation:** http://localhost:9077/redoc
-- **GitHub Repository:** https://github.com/vikrantproject/api-vault
+- **GitHub Repository:** https://github.com/INS-Vikrant/api-vault
 - **Health Check:** http://localhost:9077/api/health
 
 ---
